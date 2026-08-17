@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción - Diplomatura en Mindfulness y Gestión Emocional | mundosE</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            purple: '#4D17D4',
+                            magenta: '#E02577',
+                            violet: '#6C2BD9',
+                            yellow: '#FFDD00',
+                            dark: '#1E1B4B',
+                            lightBg: '#F8FAF2'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-banner {
+            background: linear-gradient(135deg, #E02577 0%, #7C3AED 50%, #4D17D4 100%);
+        }
+        .badge-ia {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans min-h-screen flex flex-col justify-between antialiased selection:bg-brand-purple selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="flex items-center text-3xl font-black tracking-tighter text-brand-purple">
+                    mundos<span class="text-slate-900 font-extrabold">E</span>
+                </div>
+                <span class="hidden sm:inline-block h-5 w-[1px] bg-slate-300"></span>
+                <span class="hidden sm:inline-block text-xs font-semibold uppercase tracking-wider text-slate-500">Inscripciones Online</span>
+            </div>
+            
+            <a href="https://wa.me/5493516573170?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%20la%20Diplomatura%20Universitaria%20en%20Mindfulness%20y%20Gesti%C3%B3n%20Emocional" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-medium text-xs sm:text-sm px-3.5 py-2 rounded-full transition-all duration-200 shadow-sm hover:shadow active:scale-95">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Consulta directa</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12 flex-grow w-full">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Side: Program Visual Card & Information -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+                <!-- Program Banner Image/Card -->
+                <div class="gradient-banner text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden flex flex-col justify-between min-h-[420px] border border-white/20">
+                    <!-- Background Decorative Circles -->
+                    <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-brand-yellow/20 rounded-full blur-2xl pointer-events-none"></div>
+                    <div class="absolute -left-10 -top-10 w-48 h-48 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+
+                    <!-- Header logo inside card -->
+                    <div class="flex justify-between items-start z-10">
+                        <div class="text-3xl sm:text-4xl font-black tracking-tighter text-white">
+                            mundos<span class="text-brand-yellow">E</span>
+                        </div>
+                        <div class="badge-ia rounded-full px-3 py-1 flex items-center gap-1.5 shadow-inner">
+                            <i class="fa-solid fa-wand-magic-sparkles text-brand-yellow text-xs"></i>
+                            <span class="text-[11px] font-bold tracking-wide uppercase text-white">TODO CON IA</span>
+                        </div>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="my-8 z-10">
+                        <div class="w-1.5 h-14 bg-blue-600 rounded-full mb-3 shadow-md"></div>
+                        <p class="text-white/90 text-sm font-medium tracking-wide uppercase mb-1">Diplomatura Universitaria en</p>
+                        <h1 class="text-3xl sm:text-4xl font-black leading-none tracking-tight text-white mb-2">
+                            Mindfulness<br>y Gestión<br>Emocional
+                        </h1>
+                    </div>
+
+                    <!-- Card Footer Badges -->
+                    <div class="z-10 flex flex-wrap items-center gap-2 pt-2">
+                        <span class="bg-brand-purple text-white text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full shadow-md">
+                            ONLINE | EN VIVO
+                        </span>
+                        <span class="bg-white/20 text-white text-xs font-medium px-3 py-1.5 rounded-full backdrop-blur-sm">
+                            Edición cMGE2604ON
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Course Highlights Card -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200/80 space-y-4">
+                    <h2 class="font-bold text-slate-900 text-base flex items-center gap-2">
+                        <i class="fa-solid fa-circle-info text-brand-purple"></i>
+                        Detalles del Cursado
+                    </h2>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-purple-50 text-brand-purple flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
+                                <i class="fa-regular fa-calendar-check"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-800 block">Inicio de Clases:</strong>
+                                18 de Agosto
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-purple-50 text-brand-purple flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-800 block">Horario de Cursado:</strong>
+                                Martes de 19:00 a 21:00 hs. (ARG)
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-800 block">Certificación:</strong>
+                                Diplomatura Universitaria
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Side: Enrollment Form -->
+            <div class="lg:col-span-7">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-200">
+                    
+                    <div class="border-b border-slate-100 pb-5 mb-6">
+                        <span class="inline-block bg-purple-100 text-brand-purple font-semibold text-xs px-3 py-1 rounded-full mb-2">
+                            Paso Único
+                        </span>
+                        <h2 class="text-2xl font-bold text-slate-900 tracking-tight">Formulario de Inscripción</h2>
+                        <p class="text-slate-500 text-sm mt-1">Completa tus datos para reservar tu vacante de manera inmediata vía WhatsApp.</p>
+                    </div>
+
+                    <form id="enrollmentForm" onsubmit="handleFormSubmit(event)" class="space-y-5">
+                        
+                        <!-- Nombre y Apellido -->
+                        <div>
+                            <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                Nombre y Apellido <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                    <i class="fa-regular fa-user"></i>
+                                </span>
+                                <input type="text" id="fullName" required placeholder="Ej: María Laura González"
+                                    class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Grid para Documento y Teléfono -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Nro. de Documento -->
+                            <div>
+                                <label for="dni" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                    Nro. de Documento (DNI/Pasaporte) <span class="text-rose-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                        <i class="fa-regular fa-id-card"></i>
+                                    </span>
+                                    <input type="text" id="dni" required placeholder="Ej: 35123456"
+                                        class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                                </div>
+                            </div>
+
+                            <!-- Teléfono -->
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                    Teléfono / WhatsApp <span class="text-rose-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                        <i class="fa-solid fa-phone-flip text-xs"></i>
+                                    </span>
+                                    <input type="tel" id="phone" required placeholder="Ej: +54 9 351 1234567"
+                                        class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Correo Electrónico -->
+                        <div>
+                            <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                Correo Electrónico <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                    <i class="fa-regular fa-envelope"></i>
+                                </span>
+                                <input type="email" id="email" required placeholder="ejemplo@correo.com"
+                                    class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Opción de Pago Elegida -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <label for="paymentOption" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+                                    Opción de Pago Elegida <span class="text-rose-500">*</span>
+                                </label>
+                            </div>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                    <i class="fa-regular fa-credit-card"></i>
+                                </span>
+                                <select id="paymentOption" required
+                                    class="w-full pl-10 pr-10 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all appearance-none">
+                                    <option value="" disabled selected>Selecciona una opción de pago...</option>
+                                    <option value="1) Pago único por transferencia de $ 380.167.- (Incluye BECA 30%OFF + matrícula de inscripción 100% bonificada)">
+                                        1) Pago único por transferencia de $ 380.167.- (Incluye BECA 30%OFF + matrícula 100% bonificada)
+                                    </option>
+                                    <option value="2) 6 cuotas fijas de $ 86.167.- con todas las tarjeta de crédito.">
+                                        2) 6 cuotas fijas de $ 86.167.- con todas las tarjetas de crédito
+                                    </option>
+                                </select>
+                                <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center pointer-events-none text-slate-400">
+                                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                                </span>
+                            </div>
+
+                            <!-- Botón para consultas por otras opciones de pago -->
+                            <div class="mt-2.5 text-right">
+                                <a href="https://wa.me/5493516573170?text=Hola%21%20Quisiera%20consultar%20por%20otras%20opciones%20de%20pago%20con%20tarjeta%20de%20cr%C3%A9dito%20para%20la%20Diplomatura%20en%20Mindfulness%20y%20Gesti%C3%B3n%20Emocional." 
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="inline-flex items-center gap-1.5 text-xs text-brand-purple font-semibold hover:text-purple-800 transition-colors">
+                                    <i class="fa-brands fa-whatsapp text-emerald-500 font-bold"></i>
+                                    <span>¿Consultas por otras opciones de pago con tarjeta de crédito? Haz clic aquí</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Factura (Opciones A, B o C) -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                                Tipo de Factura requerida <span class="text-rose-500">*</span>
+                            </label>
+                            <div class="grid grid-cols-3 gap-3">
+                                <label class="relative flex flex-col items-center justify-center p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition-all peer-checked:border-brand-purple has-[:checked]:border-brand-purple has-[:checked]:bg-purple-50/50 has-[:checked]:ring-2 has-[:checked]:ring-brand-purple">
+                                    <input type="radio" name="invoiceType" value="Factura A" required onchange="toggleTaxFields()" class="sr-only">
+                                    <span class="text-base font-bold text-slate-800">Factura A</span>
+                                    <span class="text-[10px] text-slate-500">Con CUIT</span>
+                                </label>
+
+                                <label class="relative flex flex-col items-center justify-center p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-brand-purple has-[:checked]:bg-purple-50/50 has-[:checked]:ring-2 has-[:checked]:ring-brand-purple">
+                                    <input type="radio" name="invoiceType" value="Factura B" required onchange="toggleTaxFields()" class="sr-only">
+                                    <span class="text-base font-bold text-slate-800">Factura B</span>
+                                    <span class="text-[10px] text-slate-500">Consumidor Final</span>
+                                </label>
+
+                                <label class="relative flex flex-col items-center justify-center p-3 border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50 transition-all has-[:checked]:border-brand-purple has-[:checked]:bg-purple-50/50 has-[:checked]:ring-2 has-[:checked]:ring-brand-purple">
+                                    <input type="radio" name="invoiceType" value="Factura C" required onchange="toggleTaxFields()" class="sr-only">
+                                    <span class="text-base font-bold text-slate-800">Factura C</span>
+                                    <span class="text-[10px] text-slate-500">Monotributo</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Datos Impositivos requeridos solo si elige Factura A -->
+                        <div id="taxFieldsContainer" class="hidden space-y-4 p-4 bg-purple-50/70 border border-purple-200 rounded-2xl transition-all animate-fadeIn">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-brand-purple flex items-center gap-2">
+                                <i class="fa-solid fa-file-invoice"></i>
+                                Datos Impositivos para Factura A
+                            </h3>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="cuit" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                        CUIT <span class="text-rose-500">*</span>
+                                    </label>
+                                    <input type="text" id="cuit" placeholder="Ej: 30-12345678-9"
+                                        class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label for="businessName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                        Razón Social / Nombre Fiscal <span class="text-rose-500">*</span>
+                                    </label>
+                                    <input type="text" id="businessName" placeholder="Ej: Empresa S.A. o Nombre Apellido"
+                                        class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="taxAddress" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">
+                                    Domicilio Fiscal <span class="text-rose-500">*</span>
+                                </label>
+                                <input type="text" id="taxAddress" placeholder="Ej: Av. Colón 1234, Piso 2, Córdoba"
+                                    class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent transition-all">
+                            </div>
+                        </div>
+
+                        <!-- Summary preview box -->
+                        <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-4 text-xs text-amber-900 space-y-1">
+                            <p class="font-bold flex items-center gap-1.5 text-amber-800">
+                                <i class="fa-solid fa-paper-plane text-xs"></i>
+                                Confirmación de Inscripción
+                            </p>
+                            <p class="text-amber-800/90 leading-relaxed">
+                                Al hacer clic en <strong>"Enviar Inscripción por WhatsApp"</strong> se abrirá tu aplicación de WhatsApp con un mensaje estructurado listo para enviar a la institución para formalizar tu registro.
+                            </p>
+                        </div>
+
+                        <!-- Botón Submit -->
+                        <button type="submit" 
+                                class="w-full bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-600/20 hover:shadow-xl hover:shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-3 text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Enviar Inscripción por WhatsApp</span>
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12 py-6">
+        <div class="max-w-6xl mx-auto px-4 text-center text-xs text-slate-500 space-y-2">
+            <p class="font-medium text-slate-600">mundosE &copy; 2026 - Diplomatura Universitaria en Mindfulness y Gestión Emocional</p>
+            <p>Atención al estudiante: <a href="https://wa.me/5493516573170" class="text-brand-purple hover:underline font-semibold">+54 9 351 657-3170</a></p>
+        </div>
+    </footer>
+
+    <!-- Success Modal Preview / Confirmation -->
+    <div id="confirmModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 transform transition-all">
+            <div class="text-center space-y-3">
+                <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto text-3xl">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900">¡Todo listo para inscribirte!</h3>
+                <p class="text-sm text-slate-600">
+                    Se generó el siguiente mensaje para enviar a nuestro WhatsApp oficial:
+                </p>
+            </div>
+
+            <!-- Message Preview Box -->
+            <div class="my-5 p-4 bg-slate-50 border border-slate-200 rounded-2xl text-xs text-slate-800 font-mono whitespace-pre-wrap max-h-56 overflow-y-auto" id="messagePreview">
+            </div>
+
+            <div class="space-y-3">
+                <a id="whatsappDirectLink" href="#" target="_blank" 
+                   class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 text-sm shadow-md transition-all">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Abrir WhatsApp y Enviar</span>
+                </a>
+
+                <button onclick="copyToClipboard()" type="button"
+                        class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 text-xs transition-all">
+                    <i class="fa-regular fa-copy"></i>
+                    <span id="copyBtnText">Copiar mensaje al portapapeles</span>
+                </button>
+
+                <button onclick="closeModal()" type="button"
+                        class="w-full text-slate-400 hover:text-slate-600 font-medium py-2 text-xs transition-all">
+                    Volver al formulario
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let generatedMessage = "";
+
+        function toggleTaxFields() {
+            const selectedInvoice = document.querySelector('input[name="invoiceType"]:checked')?.value;
+            const taxContainer = document.getElementById('taxFieldsContainer');
+            const cuitInput = document.getElementById('cuit');
+            const businessNameInput = document.getElementById('businessName');
+            const taxAddressInput = document.getElementById('taxAddress');
+
+            if (selectedInvoice === 'Factura A') {
+                taxContainer.classList.remove('hidden');
+                cuitInput.required = true;
+                businessNameInput.required = true;
+                taxAddressInput.required = true;
+            } else {
+                taxContainer.classList.add('hidden');
+                cuitInput.required = false;
+                businessNameInput.required = false;
+                taxAddressInput.required = false;
+            }
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            // Fetch form field values
+            const fullName = document.getElementById('fullName').value.trim();
+            const dni = document.getElementById('dni').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const paymentOption = document.getElementById('paymentOption').value;
+            
+            // Fetch selected radio button for Invoice
+            const invoiceRadios = document.getElementsByName('invoiceType');
+            let invoiceType = '';
+            for (const radio of invoiceRadios) {
+                if (radio.checked) {
+                    invoiceType = radio.value;
+                    break;
+                }
+            }
+
+            // Construct invoice section string depending on selection
+            let invoiceDetails = `• *Factura Solicitada:* ${invoiceType}`;
+            if (invoiceType === 'Factura A') {
+                const cuit = document.getElementById('cuit').value.trim();
+                const businessName = document.getElementById('businessName').value.trim();
+                const taxAddress = document.getElementById('taxAddress').value.trim();
+
+                invoiceDetails += `\n  - *CUIT:* ${cuit}\n  - *Razón Social:* ${businessName}\n  - *Domicilio Fiscal:* ${taxAddress}`;
+            }
+
+            // Construct exact requested base message
+            const baseText = "Quiero inscribirme en la Diplomatura Universitaria en Mindfulness y Gestión Emocional - Edición cMGE2604ON, que inicia el 18 de agosto, con cursado programado los martes de 19:00 a 21:00 hs. (ARG)";
+
+            // Build full message including all user data
+            generatedMessage = `${baseText}\n\n` +
+                `📋 *DATOS DE INSCRIPCIÓN:*\n` +
+                `• *Nombre y Apellido:* ${fullName}\n` +
+                `• *Nro. de Documento:* ${dni}\n` +
+                `• *Teléfono:* ${phone}\n` +
+                `• *Correo Electrónico:* ${email}\n` +
+                `• *Opción de Pago:* ${paymentOption}\n` +
+                `${invoiceDetails}`;
+
+            // Show preview in modal
+            document.getElementById('messagePreview').textContent = generatedMessage;
+            
+            // Build WhatsApp URL
+            const whatsappUrl = `https://wa.me/5493516573170?text=${encodeURIComponent(generatedMessage)}`;
+            document.getElementById('whatsappDirectLink').setAttribute('href', whatsappUrl);
+
+            // Open modal
+            document.getElementById('confirmModal').classList.remove('hidden');
+
+            // Attempt direct redirection
+            window.open(whatsappUrl, '_blank');
+        }
+
+        function closeModal() {
+            document.getElementById('confirmModal').classList.add('hidden');
+            document.getElementById('copyBtnText').textContent = "Copiar mensaje al portapapeles";
+        }
+
+        function copyToClipboard() {
+            if (!generatedMessage) return;
+            
+            // Standard fallback execCommand for maximum iframe compatibility
+            const tempTextArea = document.createElement('textarea');
+            tempTextArea.value = generatedMessage;
+            document.body.appendChild(tempTextArea);
+            tempTextArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempTextArea);
+
+            const copyBtnText = document.getElementById('copyBtnText');
+            copyBtnText.textContent = "¡Copiado con éxito!";
+            setTimeout(() => {
+                copyBtnText.textContent = "Copiar mensaje al portapapeles";
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
